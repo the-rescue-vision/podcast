@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>The Rescue Vision</title><link>https://urgent.s.gy/dogs</link><language>en-us</language>
+<description>Short animated stories and puzzles starring real shelter dogs. Each one is an imagined adventure, and you solve the puzzles along the way. For dogs who need help today, see the urgent list: https://urgent.s.gy/dogs</description><itunes:author>Dinky~Tehc &amp; C4G</itunes:author>
+<itunes:owner><itunes:name>Dinky~Tehc &amp; C4G</itunes:name><itunes:email>dvck000027@gmail.com</itunes:email></itunes:owner>
+<itunes:image href="https://the-rescue-vision.github.io/podcast/art.jpg"/><itunes:category text="Kids &amp; Family"><itunes:category text="Pets &amp; Animals"/></itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<item><title>Trailer: The Rescue Vision</title><description>Real shelter dogs, imagined worlds, and a 24/7 stream. The urgent list: https://urgent.s.gy/dogs</description>
+<enclosure url="https://the-rescue-vision.github.io/podcast/rv2-trailer.mp4" length="7138243" type="video/mp4"/>
+<guid isPermaLink="false">864dc083-3c9c-5910-94c0-429a789d625b</guid><pubDate>Tue, 29 Dec 2026 09:00:00 -0800</pubDate>
+<itunes:episodeType>trailer</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>
+<item><title>Oreo and the Two-Lamp Library</title><description>An imagined story about Oreo (A1302395), a real dog listed at Dallas Animal Services. Where would you put the light? Her status may have changed, so ask the shelter.</description>
+<enclosure url="https://the-rescue-vision.github.io/podcast/rv2-oreo.mp4" length="12220819" type="video/mp4"/>
+<guid isPermaLink="false">134a2878-9784-57f6-831d-96233f645fe8</guid><pubDate>Tue, 29 Dec 2026 09:01:00 -0800</pubDate>
+<itunes:episodeType>full</itunes:episodeType><itunes:episode>1</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Penny Insula and the Help Jar</title><description>An imagined story about Penny (A837593), a real puppy listed in San Antonio. Three puzzles, one shiny penny. Her status may have changed since this was made.</description>
+<enclosure url="https://the-rescue-vision.github.io/podcast/rv2-penny.mp4" length="5211394" type="video/mp4"/>
+<guid isPermaLink="false">925b9114-244d-57b1-88b6-63c6158f430e</guid><pubDate>Tue, 29 Dec 2026 09:02:00 -0800</pubDate>
+<itunes:episodeType>full</itunes:episodeType><itunes:episode>2</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Karina Marina and the Quiet Game</title><description>An imagined story about Karina Marina (A837592), a shy real dog listed in San Antonio. Help June earn his trust. His status may have changed since this was made.</description>
+<enclosure url="https://the-rescue-vision.github.io/podcast/rv2-karina.mp4" length="6128769" type="video/mp4"/>
+<guid isPermaLink="false">5f847534-9b16-5db9-9cff-8a1e8f2c1ecf</guid><pubDate>Tue, 29 Dec 2026 09:03:00 -0800</pubDate>
+<itunes:episodeType>full</itunes:episodeType><itunes:episode>3</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+</channel></rss>
